@@ -113,7 +113,29 @@ export const products: Product[] = [
       "/products/rockcupwhite-001-4.jpg",
     ],
   },
+{
+    id: "tonsui-001",
+    name: "とんすい（鍋取り皿）",
+    price: 2400,
+    origin: "益子焼（山口慶祐）",
+    category: "飯碗・丼",
+    description:
+      "鍋やすき焼きなどの取り皿用に",
+    maxQuantity: 3,
 
+    size: "直径14.5cm × 高さ5.5cm",
+    oven: true,
+    microwave: true,
+    dishwasher: true,
+    directFire: false,
+
+    images: [
+      "/products/tonsui-001.jpg",
+      "/products/tonsui-001-1.jpg",
+      "/products/tonsui-001-2.jpg",
+      "/products/tonsui-001-3.jpg",
+    ],
+  },
   {
     id: "meshiwan-flat-001",
     name: "飯碗（大きめ・平形）",
@@ -728,6 +750,29 @@ export const products: Product[] = [
       "/products/tannkatsubo-001-1.jpg",
       "/products/tannkatsubo-001-2.jpg",
       "/products/tannkatsubo-001-3.jpg",
+    ],
+  },
+  {
+    id: "uekibachi-tanka-001",
+    name: "植木鉢（炭化焼無釉）",
+    price: 28000,
+    origin: "益子焼（山口慶祐）",
+    category: "その他",
+    description:
+      "無釉のため、植木の根腐れ予防にもなります",
+    maxQuantity: 1,
+
+    size: "口径24.5cm × 高さ26cm",
+    oven: false,
+    microwave: false,
+    dishwasher: false,
+    directFire: false,
+
+    images: [
+      "/products/uekibachi-tanka-001.jpg",
+      "/products/uekibachi-tanka-001-1.jpg",
+      "/products/uekibachi-tanka-001-2.jpg",
+      "/products/uekibachi-tanka-001-3.jpg",
     ],
   },
     {
