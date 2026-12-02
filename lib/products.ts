@@ -292,7 +292,7 @@ export const products: Product[] = [
     category: "皿・プレート",
     description:
       "切り身魚やカプレーゼなど趣向を変えてたまには長方形の器を。",
-    maxQuantity: 1,
+    maxQuantity: 0,
 
     size: "約21cm × 12cm × 高さ2.5cm",
     oven: true,
