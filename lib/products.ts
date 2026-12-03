@@ -664,6 +664,29 @@ export const products: Product[] = [
     ],
   },
   {
+    id: "tannka-chawan-001",
+    name: "飯碗・抹茶碗（炭化焼無釉）",
+    price: 5500,
+    origin: "益子焼（山口慶祐）",
+    category: "その他",
+    description:
+      "抹茶碗・ご飯茶碗でも。※こちらは無釉のため使用後は乾燥状態で保管してください。長時間水分を入れますと滲みることがあります。",
+    maxQuantity: 4,
+
+    size: "直径15cm × 高さ6.5cm",
+    oven: false,
+    microwave: false,
+    dishwasher: false,
+    directFire: false,
+
+    images: [
+      "/products/tannka-chawan-001.jpg",
+      "/products/tannka-chawan-001-1.jpg",
+      "/products/tannka-chawan-001-2.jpg",
+      "/products/tannka-chawan-001-3.jpg",
+    ],
+  },
+  {
     id: "tannkachoko-001",
     name: "おちょこ（炭化焼無釉）",
     price: 4400,
