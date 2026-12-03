@@ -185,7 +185,29 @@ export const products: Product[] = [
       "/products/meshiwan-bowl-001-4.jpg",
     ],
   },
+{
+    id: "chubachi-hiiro-001",
+    name: "小どんぶり（緋色）",
+    price: 3300,
+    origin: "益子焼（山口慶祐）",
+    category: "鉢・ボウル",
+    description:
+      "益子の土が見える緋色の刷毛目を施しました",
+    maxQuantity: 3,
 
+    size: "直径15cm × 高さ6.5cm",
+    oven: true,
+    microwave: true,
+    dishwasher: true,
+    directFire: false,
+
+    images: [
+      "/products/chubachi-hiiro-001.jpg",
+      "/products/chubachi-hiiro-001-1.jpg",
+      "/products/chubachi-hiiro-001-2.jpg",
+      "/products/chubachi-hiiro-001-3.jpg",
+    ],
+  },
   {
     id: "chubachiao-001",
     name: "中鉢（青霞）",
@@ -287,12 +309,12 @@ export const products: Product[] = [
   {
     id: "square-medium-001",
     name: "角皿",
-    price: 2500,
+    price: 3300,
     origin: "益子焼（山口慶祐）",
     category: "皿・プレート",
     description:
       "切り身魚やカプレーゼなど趣向を変えてたまには長方形の器を。",
-    maxQuantity: 0,
+    maxQuantity: 1,
 
     size: "約21cm × 12cm × 高さ2.5cm",
     oven: true,
@@ -832,7 +854,29 @@ export const products: Product[] = [
   "/products/gift-card-7000-03.jpg",
 ],
   },
-  
+  {
+    id: "kakuzara-hiiro-001",
+    name: "角皿（緋色）",
+    price: 3300,
+    origin: "益子焼（山口慶祐）",
+    category:  "皿・プレート",
+    description:
+      "フラットな面に台が付いているため、料理が映えます。※こちらは無釉のため使用後は乾燥状態で保管してください。長時間水分を入れますと滲みることがあります。",
+    maxQuantity: 0,
+
+    size: "長辺21cm × 短辺12.5cm ×高さ2.5cm",
+    oven: false,
+    microwave: false,
+    dishwasher: false,
+    directFire: false,
+
+    images: [
+      "/products/kakuzara-hiiro-001.jpg",
+      "/products/kakuzara-hiiro-001-1.jpg",
+      "/products/kakuzara-hiiro-001-2.jpg",
+      "/products/kakuzara-hiiro-001-3.jpg",
+    ],
+  },
     {
     id: "coffee-a-001",
     name: "コーヒーカップ（窯変白）",
