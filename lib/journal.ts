@@ -63,8 +63,6 @@ export const journalArticles: JournalArticle[] = [
       "【47BASE 掲載記事】\nhttps://47base.jp/blog/103031/",
       "【47BASE 掲載記事】\nhttps://47base.jp/column/104551/",
       "【47BASE インタビュー動画】\nhttps://47base.jp/movie/104449/",
-      "つちとひとの器は、オンラインショップからご購入いただけます。日々の暮らしに寄り添う器を、ぜひご覧ください。",
-      "オンラインショップ\nhttps://tsuchitohito.jp/store",
     ],
   },
   {
