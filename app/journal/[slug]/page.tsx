@@ -17,6 +17,35 @@ export default async function JournalDetailPage({
     notFound();
   }
 
+  // 本文中のURLをクリックできるリンクに変換
+  const renderParagraph = (text: string) => {
+    const parts = text.split(/(https?:\/\/[^\s]+)/g);
+
+    return parts.map((part, index) => {
+      if (part.startsWith("http://") || part.startsWith("https://")) {
+        const isShopLink = part.includes("tsuchitohito.jp/store");
+
+        return (
+          <a
+            key={index}
+            href={part}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={
+              isShopLink
+                ? "inline-block mt-3 px-7 py-3 bg-[#333] text-white text-xs tracking-[0.15em] hover:opacity-70 transition"
+                : "text-[#8a735d] underline underline-offset-4 hover:opacity-60 transition"
+            }
+          >
+            {isShopLink ? "オンラインショップを見る" : part}
+          </a>
+        );
+      }
+
+      return part;
+    });
+  };
+
   return (
     <main className="min-h-screen bg-white text-[#333]">
       <article className="max-w-3xl mx-auto px-6 pt-20 pb-32">
@@ -53,8 +82,8 @@ export default async function JournalDetailPage({
         <div className="max-w-2xl mx-auto">
           {article.content.map((paragraph, index) => (
             <div key={index}>
-              <p className="text-sm md:text-base leading-9 tracking-wide text-[#444] mb-10">
-                {paragraph}
+              <p className="text-sm md:text-base leading-9 tracking-wide text-[#444] mb-10 whitespace-pre-line">
+                {renderParagraph(paragraph)}
               </p>
 
               {/* 2段落目の後に2枚目の写真 */}
