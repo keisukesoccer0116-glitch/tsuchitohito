@@ -256,31 +256,6 @@ export const products: Product[] = [
       "/products/chubachihakusui-001-4.jpg",
     ],
   },
-  {
-    id: "nandemo-a-001",
-    name: "中鉢（白）",
-    price: 2800,
-    origin: "益子焼（山口慶祐）",
-    category: "鉢・ボウル",
-    description:
-      "何でも乗せられる器を目指しました。洗い物を減らしたい朝ごはんやお昼ごはん、サッと済ませたいときにも重宝します。",
-    maxQuantity: 2,
-
-    size: "直径18cm × 高さ6.5cm",
-    oven: true,
-    microwave: true,
-    dishwasher: true,
-    directFire: false,
-
-    images: [
-      "/products/nandemo-a-001.jpg",
-      "/products/nandemo-a-001-1.jpg",
-      "/products/nandemo-a-001-2.jpg",
-      "/products/nandemo-a-001-3.jpg",
-      "/products/nandemo-a-001-4.jpg",
-    ],
-  },
-
   
   {
     id: "square-small-001",
@@ -774,6 +749,79 @@ export const products: Product[] = [
       "/products/tannkaplate-001-2.jpg",
     ],
   },
+
+  {
+    id: "tannkashikaku-small-001",
+    name: "角皿小（炭化焼無釉）",
+    price: 5500,
+    origin: "益子焼（山口慶祐）",
+    category: "その他",
+    description:
+      "おつまみやくだもの、小物入れにも。※こちらは無釉のため使用後は乾燥状態で保管してください。長時間水分を入れますと滲みることがあります。",
+    maxQuantity: 1,
+
+    size: "長辺21cm ×短辺7cm× 高さ2cm",
+    oven: false,
+    microwave: false,
+    dishwasher: false,
+    directFire: false,
+
+    images: [
+      "/products/tannkashikaku-small-001.jpg",
+      "/products/tannkashikaku-small-001-1.jpg",
+      "/products/tannkashikaku-small-001-2.jpg",
+      "/products/tannkashikaku-small-001-3.jpg",
+    ],
+  },
+
+  {
+    id: "tannkashikaku-001",
+    name: "角皿（炭化焼無釉）",
+    price: 6600,
+    origin: "益子焼（山口慶祐）",
+    category: "その他",
+    description:
+      "おつまみやくだもの、小物入れにも。※こちらは無釉のため使用後は乾燥状態で保管してください。長時間水分を入れますと滲みることがあります。",
+    maxQuantity: 1,
+
+    size: "長辺31.5cm ×短辺9.5cm× 高さ2.5cm",
+    oven: false,
+    microwave: false,
+    dishwasher: false,
+    directFire: false,
+
+    images: [
+      "/products/tannkashikaku-001.jpg",
+      "/products/tannkashikaku-001-1.jpg",
+      "/products/tannkashikaku-001-2.jpg",
+      "/products/tannkashikaku-001-3.jpg",
+    ],
+  },
+
+  {
+    id: "tannkamaru-001",
+    name: "角皿（炭化焼無釉）",
+    price: 6600,
+    origin: "益子焼（山口慶祐）",
+    category: "その他",
+    description:
+      "おつまみやくだもの、小物入れにも。※こちらは無釉のため使用後は乾燥状態で保管してください。長時間水分を入れますと滲みることがあります。",
+    maxQuantity: 1,
+
+    size: "長辺31.5cm ×短辺9.5cm× 高さ2.5cm",
+    oven: false,
+    microwave: false,
+    dishwasher: false,
+    directFire: false,
+
+    images: [
+      "/products/tannkamaru-001.jpg",
+      "/products/tannkamaru-001-1.jpg",
+      "/products/tannkamaru-001-2.jpg",
+      "/products/tannkamaru-001-3.jpg",
+    ],
+  },
+
   {
     id: "tannkatsubo-001",
     name: "壺（炭化焼無釉）",
@@ -946,6 +994,31 @@ export const products: Product[] = [
       "/products/soup-white-001-2.jpg",
       "/products/soup-white-001-3.jpg",
       "/products/soup-white-001-4.jpg",
+    ],
+  },
+
+  {
+    id: "nandemo-a-001",
+    name: "中鉢（白）",
+    price: 2800,
+    origin: "益子焼（山口慶祐）",
+    category: "鉢・ボウル",
+    description:
+      "何でも乗せられる器を目指しました。洗い物を減らしたい朝ごはんやお昼ごはん、サッと済ませたいときにも重宝します。",
+    maxQuantity: 0,
+
+    size: "直径18cm × 高さ6.5cm",
+    oven: true,
+    microwave: true,
+    dishwasher: true,
+    directFire: false,
+
+    images: [
+      "/products/nandemo-a-001.jpg",
+      "/products/nandemo-a-001-1.jpg",
+      "/products/nandemo-a-001-2.jpg",
+      "/products/nandemo-a-001-3.jpg",
+      "/products/nandemo-a-001-4.jpg",
     ],
   },
 
