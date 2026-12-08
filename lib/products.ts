@@ -800,7 +800,7 @@ export const products: Product[] = [
 
   {
     id: "tannkamaru-001",
-    name: "角皿（炭化焼無釉）",
+    name: "花台・プレート・フラット・鍋敷き（炭化焼無釉）",
     price: 6600,
     origin: "益子焼（山口慶祐）",
     category: "その他",
@@ -808,7 +808,7 @@ export const products: Product[] = [
       "おつまみやくだもの、小物入れにも。※こちらは無釉のため使用後は乾燥状態で保管してください。長時間水分を入れますと滲みることがあります。",
     maxQuantity: 1,
 
-    size: "長辺31.5cm ×短辺9.5cm× 高さ2.5cm",
+    size: "18cm",
     oven: false,
     microwave: false,
     dishwasher: false,
