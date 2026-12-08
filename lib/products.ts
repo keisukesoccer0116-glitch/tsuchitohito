@@ -975,7 +975,7 @@ export const products: Product[] = [
   {
     id: "soup-white-001",
     name: "スープカップ",
-    price: 2200,
+    price: 2600,
     origin: "益子焼（山口慶祐）",
     category: "湯呑・カップ",
     description:
@@ -1025,7 +1025,7 @@ export const products: Product[] = [
   {
     id: "soup-001",
     name: "スープカップ",
-    price: 2200,
+    price: 2600,
     origin: "益子焼（山口慶祐）",
     category: "湯呑・カップ",
     description:
@@ -1097,7 +1097,7 @@ export const products: Product[] = [
    {
     id: "cake-small-001",
     name: "平らな器（小）",
-    price: 2800,
+    price: 3300,
     origin: "益子焼（山口慶祐）",
     category: "皿・プレート",
     description:
@@ -1195,7 +1195,7 @@ export const products: Product[] = [
   {
     id: "pasta-001",
     name: "パスタ皿・カレー皿",
-    price: 3800,
+    price: 4400,
     origin: "益子焼（山口慶祐）",
     category: "鉢・ボウル",
     description:
@@ -1218,7 +1218,7 @@ export const products: Product[] = [
   {
     id: "nandemo-b-001",
     name: "リム皿（黒・緑釉流れ）",
-    price: 3300,
+    price: 3800,
     origin: "益子焼（山口慶祐）",
     category: "鉢・ボウル",
     description:
@@ -1241,7 +1241,7 @@ export const products: Product[] = [
   {
     id: "teapot-a-001",
     name: "ティーポット",
-    price: 5500,
+    price: 7700,
     origin: "益子焼（山口慶祐）",
     category: "その他",
     description:
@@ -1265,7 +1265,7 @@ export const products: Product[] = [
     {
     id: "flower-small-a-001",
     name: "一輪挿し（飴色）",
-    price: 2400,
+    price: 2800,
     origin: "益子焼（山口慶祐）",
     category: "花器",
     description:
@@ -1288,7 +1288,7 @@ export const products: Product[] = [
   {
     id: "flower-small-b-001",
     name: "一輪挿し（瑠璃色）",
-    price: 2400,
+    price: 2800,
     origin: "益子焼（山口慶祐）",
     category: "花器",
     description:
@@ -1310,7 +1310,7 @@ export const products: Product[] = [
   {
     id: "flower-small-c-001",
     name: "一輪挿し",
-    price: 2400,
+    price: 2800,
     origin: "益子焼（山口慶祐）",
     category: "花器",
     description:
