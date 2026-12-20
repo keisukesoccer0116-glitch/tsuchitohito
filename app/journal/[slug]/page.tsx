@@ -27,18 +27,28 @@ export default async function JournalDetailPage({
 
         return (
           <a
-            key={index}
-            href={part}
-            target="_blank"
-            rel="noopener noreferrer"
-            className={
-              isShopLink
-                ? "inline-block mt-3 px-7 py-3 bg-[#333] text-white text-xs tracking-[0.15em] hover:opacity-70 transition"
-                : "text-[#8a735d] underline underline-offset-4 hover:opacity-60 transition"
-            }
-          >
-            {isShopLink ? "オンラインショップを見る" : part}
-          </a>
+  key={index}
+  href={part}
+  target="_blank"
+  rel="noopener noreferrer"
+  className={
+    isShopLink
+      ? "inline-block mt-3 px-8 py-4 border border-[#999] bg-white text-[#333] text-xs tracking-[0.15em] hover:bg-[#f7f6f3] transition"
+      : "text-[#8a735d] underline underline-offset-4 hover:opacity-60 transition"
+  }
+  style={
+    isShopLink
+      ? {
+          color: "#333333",
+          backgroundColor: "#ffffff",
+          borderColor: "#999999",
+          textDecoration: "none",
+        }
+      : undefined
+  }
+>
+  {isShopLink ? "オンラインショップを見る" : part}
+</a>
         );
       }
 
