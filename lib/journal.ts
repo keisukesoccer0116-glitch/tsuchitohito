@@ -14,10 +14,10 @@ export const journalArticles: JournalArticle[] = [
     title: "ピンク色のオーダーメイド陶器を制作しました｜ご希望の色や形に合わせた器づくり",
     date: "2027.01.01",
     category: "オーダーメイド・制作事例",
-    thumbnail: "/custom-order-pink-photos/pink-series-01.webp",
+    thumbnail: "/custom-order-pink-photos/pink-series-01.jpg",
     images: [
-      "/custom-order-pink-photos/pink-series-01.webp",
-      "/custom-order-pink-photos/pink-series-02.webp",
+      "/custom-order-pink-photos/pink-series-01.jpg",
+      "/custom-order-pink-photos/pink-series-02.jpg",
     ],
     content: [
       "このたび、お客様からご依頼いただき、ピンク色を基調とした陶器の器をオーダーメイドで制作いたしました。",
